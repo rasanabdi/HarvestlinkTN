@@ -1,4 +1,4 @@
-# HarvestLink Tennessee – Website Notes
+# HarvestLink Tennessee
 INFS 2400 International Website Project | Rasan Abdlrahman & Erenee Makram | UN SDG 2 (Zero Hunger), Target 2.1
 
 ## Files
